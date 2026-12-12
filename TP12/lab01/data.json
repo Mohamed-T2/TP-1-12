@@ -1,0 +1,38 @@
+
+[
+    {
+        "id": 1,
+        "title": "Python",
+        "category": "Программирование",
+        "amount": 4,
+        "completed": false
+    },
+    {
+        "id": 2,
+        "title": "Базы данных",
+        "category": "Учёба",
+        "amount": 2,
+        "completed": true
+    },
+    {
+        "id": 3,
+        "title": "Алгоритмы",
+        "category": "Программирование",
+        "amount": 3,
+        "completed": false
+    },
+    {
+        "id": 4,
+        "title": "Математика",
+        "category": "Учёба",
+        "amount": 2,
+        "completed": true
+    },
+    {
+        "id": 5,
+        "title": "Английский язык",
+        "category": "Языки",
+        "amount": 1,
+        "completed": false
+    }
+]
